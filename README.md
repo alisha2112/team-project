@@ -32,11 +32,7 @@ npx playwright show-report   # HTML-звіт
 
 1. Перед роботою: `git pull origin main`.
 2. Своя гілка: `git checkout -b feat/<ім'я>-<задача>`, наприклад `feat/maksym-ui-cart`.
-3. Пуш гілки і Pull Request у `main`. Злиття лише після схвалення колеги і зеленого прогону GitHub Actions.
+3. Пуш гілки і Pull Request у `main`. Гілка зливається в `main` через Pull Request, щойно прогін GitHub Actions зелений.
 4. У UI-тестах завжди повна адреса: `await page.goto('https://academybugs.com/find-bugs/')`, бо `baseURL` вказує на Petstore.
 5. Тести на провалені тест-кейси не пишемо або позначаємо `test.fixme`, щоб не блокувати CI.
 6. Важкі JSON-звіти Artillery в репозиторій не додаємо, лише `load-test.yml`.
-
-## Рев'ю
-
-Учасник 1 → Учасник 4, Учасник 2 → Учасник 3, Учасник 3 → Учасник 2, Учасник 4 → Учасник 1.
