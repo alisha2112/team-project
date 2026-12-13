@@ -1,0 +1,25 @@
+{
+  "name": "team-project",
+  "version": "1.0.0",
+  "description": "Командний проєкт ЯПЗТ: UI (AcademyBugs), API (Swagger Petstore) і навантажувальні тести, CI/CD у GitHub Actions",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui_",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alisha2112/team-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alisha2112/team-project/issues"
+  },
+  "homepage": "https://github.com/alisha2112/team-project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
