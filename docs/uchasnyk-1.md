@@ -86,4 +86,4 @@ QA Lead, CI/CD і E2E. Об'єкт: вебмагазин [AcademyBugs](https://a
 | UC-02 | TC-03 | Pass | `ui_cart.spec.js` › TC-03 | – |
 | UC-02 | TC-04 | Fail | – | BR-02 |
 
-Дошку Trello з правилами Butler ми замінили на GitHub (гілки, Pull Requests, Actions), як дозволяє оновлення завдання від 09.12. Кожна гілка потрапляє в `main` лише через Pull Request із зеленим прогоном GitHub Actions; зливаю гілки я.
+Дошку Trello з правилами Butler ми замінили на GitHub (гілки, Pull Requests, Actions), як дозволяє оновлення завдання від 09.12. Кожна гілка потрапляє в `main` лише через Pull Request із зеленим прогоном GitHub Actions; кожен зливає свій PR сам.
