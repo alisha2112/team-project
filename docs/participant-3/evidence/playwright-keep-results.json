@@ -1,0 +1,189 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\node_modules\\.pnpm\\@playwright+test@1.66.0\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/api_pet.spec.js",
+      "--project=chromium",
+      "--grep=P3-API-01"
+    ],
+    "configFile": "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\playwright.config.js",
+    "rootDir": "E:/Навчання/ЯПЗТ/Груповий_проєкт_Учасник_3/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Навчання/ЯПЗТ/Груповий_проєкт_Учасник_3/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/Навчання/ЯПЗТ/Груповий_проєкт_Учасник_3/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests",
+        "snapshotDir": "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://petstore.swagger.io/v2/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report-keep"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/playwright-keep-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api_pet.spec.js",
+      "file": "api_pet.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "experiment",
+                  "description": "DELETE and GET 404 temporarily disabled for Swagger verification"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2008,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "SWAGGER_CHECK_PET_ID=1797238694035788\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T08:58:13.967Z",
+                  "annotations": [
+                    {
+                      "type": "experiment",
+                      "description": "DELETE and GET 404 temporarily disabled for Swagger verification"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "POST pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTcyMzg2OTQwMzU3ODgsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTcyMzg2OTQwMzU3ODhcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwiYXZhaWxhYmxlXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET verified pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3MjM4Njk0MDM1Nzg4IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzIzODY5NDAzNTc4OCxcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzIzODY5NDAzNTc4OFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJhdmFpbGFibGVcIn0iCn0="
+                    },
+                    {
+                      "name": "PUT pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTcyMzg2OTQwMzU3ODgsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTcyMzg2OTQwMzU3ODgtdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJzb2xkXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET verified pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3MjM4Njk0MDM1Nzg4IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzIzODY5NDAzNTc4OCxcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzIzODY5NDAzNTc4OC11cGRhdGVkXCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInNvbGRcIn0iCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "db6f7b56a026324ddcc1-16cfbd9355bb15cbe11a",
+          "file": "api_pet.spec.js",
+          "line": 55,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T08:58:12.767Z",
+    "duration": 3325.7030000000004,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

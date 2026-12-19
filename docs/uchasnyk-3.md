@@ -29,7 +29,7 @@
 
 ## Інтеграція та залежності
 
-Перевірено main `101fed23dc646681f8a67dae66d19e1cb77ceaeb` репозиторію https://github.com/alisha2112/team-project. Локальна гілка внеску: `feat/participant3-api-pet`. Push, PR, схвалення та merge не виконувалися.
+Перевірено main `101fed23dc646681f8a67dae66d19e1cb77ceaeb` репозиторію https://github.com/alisha2112/team-project. Локальна гілка внеску: `feat/participant3-api-pet`. Гілку опубліковано, створено [PR №5](https://github.com/alisha2112/team-project/pull/5). [GitHub Actions](https://github.com/alisha2112/team-project/actions/runs/50476902769) для коду c4d35196400e завершився успішно. Схвалення колегою та merge не виконувалися.
 
 Рев’ю учасника 2 виконано 19.12.2026: коміт 42d447573042ed55190c2c90119ce9cfce217fe4, два оригінальні UI-тести пройшли (13.4 с), блокувальних зауважень немає. Неблокувальна рекомендація і межі перевірки — у `docs/review-participant-2.md`. GitHub Approve не надсилався.
 
@@ -37,3 +37,6 @@
 
 
 Після рев’ю власного коду DELETE/GET 404 стали обов’язковими кроками сценаріїв, а перший GET перевіряє всі очікувані поля. Дві ін’єкції помилкових відповідей на локальному імітаторі тепер коректно провалюють тест; це очікуваний контроль, окремий від 2 Passed на реальному Petstore. Доказ: `evidence/review-regression-results.json`.
+
+
+Файли для перегляду в GitHub: [Word-звіт](participant-3/report.docx), [докази](participant-3/evidence/), [HTML локального прогону](participant-3/playwright-report/index.html). Ці посилання відносні до каталогу docs спільного репозиторію.

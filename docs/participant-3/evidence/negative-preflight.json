@@ -1,0 +1,17 @@
+[
+  {
+    "id": 20261214045258,
+    "status": 404,
+    "body": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  },
+  {
+    "id": 20261214045259,
+    "status": 404,
+    "body": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  },
+  {
+    "id": 20261214045260,
+    "status": 404,
+    "body": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  }
+]

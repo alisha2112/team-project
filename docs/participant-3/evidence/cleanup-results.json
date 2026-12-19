@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1797238694035788,
+    "before": {
+      "id": 1797238694035788,
+      "name": "qa-p3-crud-1797238694035788-updated",
+      "photoUrls": [
+        "https://example.com/qa-pet.png"
+      ],
+      "tags": [],
+      "status": "sold"
+    },
+    "deleteStatus": 200,
+    "deleteBody": "{\"code\":200,\"type\":\"unknown\",\"message\":\"1797238694035788\"}",
+    "afterStatus": 404,
+    "afterBody": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  },
+  {
+    "id": 20261214045258,
+    "before": {
+      "id": 20261214045258,
+      "photoUrls": [
+        "https://example.com/p3-missing-name-20261214045258.png"
+      ],
+      "tags": [],
+      "status": "available"
+    },
+    "deleteStatus": 200,
+    "deleteBody": "{\"code\":200,\"type\":\"unknown\",\"message\":\"20261214045258\"}",
+    "afterStatus": 404,
+    "afterBody": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  },
+  {
+    "id": 20261214045259,
+    "before": {
+      "id": 20261214045259,
+      "name": "QA-P3-photo-20261214045259",
+      "photoUrls": [
+        "@@@!!!"
+      ],
+      "tags": [],
+      "status": "available"
+    },
+    "deleteStatus": 200,
+    "deleteBody": "{\"code\":200,\"type\":\"unknown\",\"message\":\"20261214045259\"}",
+    "afterStatus": 404,
+    "afterBody": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  },
+  {
+    "id": 20261214045260,
+    "before": {
+      "id": 20261214045260,
+      "name": "QA-P3-status-20261214045260",
+      "photoUrls": [
+        "https://example.com/qa-pet.png"
+      ],
+      "tags": [],
+      "status": "invalid_status"
+    },
+    "deleteStatus": 200,
+    "deleteBody": "{\"code\":200,\"type\":\"unknown\",\"message\":\"20261214045260\"}",
+    "afterStatus": 404,
+    "afterBody": "{\"code\":1,\"type\":\"error\",\"message\":\"Pet not found\"}"
+  }
+]
