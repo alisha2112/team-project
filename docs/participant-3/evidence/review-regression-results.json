@@ -1,0 +1,100 @@
+[
+  {
+    "scenario": "missing-before-delete",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:24:00.707Z",
+      "duration": 1368.1309999999999,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "PUT",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675841780945"
+      }
+    ],
+    "output": "\nRunning 1 test using 1 worker\n\n(node:36124) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/1] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: Cleanup ownership check\n\n    expect(received).toBe(expected) // Object.is equality\n\n    Expected: 200\n    Received: 404\n\n      39 |   // Only emergency cleanup may accept a record that is already absent.\n      40 |   if (allowAbsent && current.status() === 404) return;\n    > 41 |   expect(current.status(), 'Cleanup ownership check').toBe(200);\n         |                                                       ^\n      42 |   const body = await current.json();\n      43 |   const ownedNames = [pet.name, pet.name.replace(/-updated$/, '')];\n      44 |   expect(ownedNames, 'Delete only a record owned by this test').toContain(body.name);\n        at deletePet (E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:41:55)\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:85:9\n\n    Error Context: ..\\tmp\\pr13\\review\\missing-before-delete-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n  1 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n"
+  },
+  {
+    "scenario": "wrong-fields-after-post",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:24:03.517Z",
+      "duration": 1228.137,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675844589448"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675844589448"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675844589448"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797675844589448"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675844589448"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797675844589448"
+      }
+    ],
+    "output": "\nRunning 1 test using 1 worker\n\n(node:24784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/1] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: expect(received).toMatchObject(expected)\n\n    - Expected  - 2\n    + Received  + 2\n\n      Object {\n        \"id\": 1797675844589448,\n        \"name\": \"qa-p3-crud-1797675844589448\",\n        \"photoUrls\": Array [\n    -     \"https://example.com/qa-pet.png\",\n    +     \"incorrectly-stored-photo\",\n        ],\n    -   \"status\": \"available\",\n    +   \"status\": \"sold\",\n      }\n\n      67 |       expect(post.status()).toBe(200);\n      68 |       expect(await record(post, 'POST pet', info)).toMatchObject(pet);\n    > 69 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n         |                                                 ^\n      70 |       pet.name += '-updated';\n      71 |       pet.status = 'sold';\n      72 |       const put = await request.put('pet', { data: pet });\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:69:49\n\n    Error Context: ..\\tmp\\pr13\\review\\wrong-fields-after-post-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n  1 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n"
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1214-906-0_26.1214.906.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\node_modules\\.pnpm\\@playwright+test@1.66.0\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review\\config.cjs"
+    ],
+    "configFile": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review\\config.cjs",
+    "rootDir": "E:/Навчання/ЯПЗТ/tmp/pr13/participant2-review",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Навчання/ЯПЗТ/tmp/pr13/participant2-review/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/Навчання/ЯПЗТ/tmp/pr13/participant2-review",
+        "testIgnore": [],
+        "testMatch": [
+          "ui_catalog.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review",
+        "snapshotDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review",
+        "testIgnore": [],
+        "testMatch": "ui_catalog.spec.js",
+        "timeout": 60000,
+        "use": {
+          "channel": "chrome",
+          "headless": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\participant2-review\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui_catalog.spec.js",
+      "file": "ui_catalog.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-03 Перегляд каталогу, UC-04 Пошук товарів (AcademyBugs)",
+          "file": "ui_catalog.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05 Сортування всіх товарів за назвою від A до Z",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6185,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T10:26:06.488Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f442bcd0242377f1f903-9c533c70fd921ef06d6c",
+              "file": "ui_catalog.spec.js",
+              "line": 4,
+              "column": 3
+            },
+            {
+              "title": "TC-07 Пошук Flamingo через Product Search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5282,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T10:26:13.168Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f442bcd0242377f1f903-fc9a40cf36e311f6dea7",
+              "file": "ui_catalog.spec.js",
+              "line": 18,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-19T10:26:05.532Z",
+    "duration": 13354.629,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

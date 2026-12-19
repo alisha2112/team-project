@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-19",
+  "apiStats": {
+    "startTime": "2026-12-19T10:47:34.339Z",
+    "duration": 5331.950000000001,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "uiReviewStats": {
+    "startTime": "2026-12-19T10:26:05.532Z",
+    "duration": 13354.629,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "apiSourceSHA256": "9b5f36d904bf7aec50a4fd42a084a070c89917d20e80d0a62e6c7bcffdfac053",
+  "localBranch": "feat/participant3-api-pet",
+  "remotePublished": true,
+  "expectedMockFailures": 2,
+  "reviewedParticipant2Commit": "42d447573042ed55190c2c90119ce9cfce217fe4",
+  "baseCommitAtVerification": "1afc81616082f6bdccde66f8848c1d988d2e3f7f",
+  "failureCleanupRegressionModes": 4,
+  "note": "Локальна перевірка нової версії API-файла, визначеної apiSourceSHA256; стан CI актуального коміту див. у PR №5."
+}

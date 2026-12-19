@@ -1,0 +1,10 @@
+{
+  "pullRequest": "https://github.com/alisha2112/team-project/pull/5",
+  "number": 5,
+  "verifiedCodeRevision": "c4d35196400ef5f506ad6ad87fa6c10145d3ad26",
+  "workflowRun": "https://github.com/alisha2112/team-project/actions/runs/50476902769",
+  "runId": 50476902769,
+  "status": "completed",
+  "conclusion": "success",
+  "note": "Успішний прогін версії коду перед окремим комітом звіту й доказів; поточні перевірки PR доступні за його посиланням."
+}
