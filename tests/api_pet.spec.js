@@ -59,11 +59,12 @@ test('P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404',
     const pet = newPet('crud');
     const missing = await request.get(`pet/${pet.id}`);
     expect(missing.status(), 'Unique ID is initially absent').toBe(404);
-    let created = false;
+    let cleanupNeeded = false;
     let preserved = false;
     try {
+      // POST can store the pet even when its response fails or is lost.
+      cleanupNeeded = true;
       const post = await request.post('pet', { data: pet });
-      created = post.status() === 200;
       expect(post.status()).toBe(200);
       expect(await record(post, 'POST pet', info)).toMatchObject(pet);
       expect(await readPet(request, pet, info)).toMatchObject(pet);
@@ -83,10 +84,10 @@ test('P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404',
         preserved = true;
       } else {
         await deletePet(request, pet, info);
-        created = false;
+        cleanupNeeded = false;
       }
     } finally {
-      if (created && !preserved) await deletePet(request, pet, info, true);
+      if (cleanupNeeded && !preserved) await deletePet(request, pet, info, true);
     }
   });
 
@@ -94,10 +95,10 @@ test('P3-API-02 findByStatus: власний pending-об’єкт і GET 404 п
   async ({ request }, info) => {
     const pet = newPet('status', 'pending');
     expect((await request.get(`pet/${pet.id}`)).status()).toBe(404);
-    let created = false;
+    let cleanupNeeded = false;
     try {
+      cleanupNeeded = true;
       const post = await request.post('pet', { data: pet });
-      created = post.status() === 200;
       expect(post.status()).toBe(200);
       expect(await record(post, 'POST pending pet', info)).toMatchObject(pet);
       expect(await readPet(request, pet, info)).toMatchObject(pet);
@@ -108,8 +109,8 @@ test('P3-API-02 findByStatus: власний pending-об’єкт і GET 404 п
       expect(pets).toContainEqual(expect.objectContaining(pet));
       expect(pets.every(item => item.status === 'pending')).toBe(true);
       await deletePet(request, pet, info);
-      created = false;
+      cleanupNeeded = false;
     } finally {
-      if (created) await deletePet(request, pet, info, true);
+      if (cleanupNeeded) await deletePet(request, pet, info, true);
     }
   });

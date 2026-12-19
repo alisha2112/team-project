@@ -1,7 +1,7 @@
 {
   "config": {
     "argv": [
-      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1214-906-0_26.1214.906.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1218-836-0_26.1218.836.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
       "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "tests/api_pet.spec.js",
@@ -120,43 +120,43 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1815,
+                  "duration": 2109,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-19T10:24:24.458Z",
+                  "startTime": "2026-12-19T10:47:35.455Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "POST pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzU4NjQ1MDE5ODYsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc2NzU4NjQ1MDE5ODZcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwiYXZhaWxhYmxlXCJ9Igp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzcyNTU1MDIwMzYsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc2NzcyNTU1MDIwMzZcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwiYXZhaWxhYmxlXCJ9Igp9"
                     },
                     {
                       "name": "GET verified pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY0NTAxOTg2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NTg2NDUwMTk4NixcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzY3NTg2NDUwMTk4NlwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJhdmFpbGFibGVcIn0iCn0="
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU1NTAyMDM2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NzI1NTUwMjAzNixcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzY3NzI1NTUwMjAzNlwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJhdmFpbGFibGVcIn0iCn0="
                     },
                     {
                       "name": "PUT pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzU4NjQ1MDE5ODYsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc2NzU4NjQ1MDE5ODYtdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJzb2xkXCJ9Igp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzcyNTU1MDIwMzYsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc2NzcyNTU1MDIwMzYtdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJzb2xkXCJ9Igp9"
                     },
                     {
                       "name": "GET verified pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY0NTAxOTg2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NTg2NDUwMTk4NixcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzY3NTg2NDUwMTk4Ni11cGRhdGVkXCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInNvbGRcIn0iCn0="
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU1NTAyMDM2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NzI1NTUwMjAzNixcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5NzY3NzI1NTUwMjAzNi11cGRhdGVkXCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInNvbGRcIn0iCn0="
                     },
                     {
                       "name": "DELETE owned pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY0NTAxOTg2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3Njc1ODY0NTAxOTg2XCJ9Igp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU1NTAyMDM2IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3Njc3MjU1NTAyMDM2XCJ9Igp9"
                     },
                     {
                       "name": "GET 404 after deletion",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY0NTAxOTg2IiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU1NTAyMDM2IiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
                     }
                   ]
                 }
@@ -185,38 +185,38 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1472,
+                  "duration": 2024,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-19T10:24:26.310Z",
+                  "startTime": "2026-12-19T10:47:37.604Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "POST pending pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzU4NjYzMTc0OTgsXCJuYW1lXCI6XCJxYS1wMy1zdGF0dXMtMTc5NzY3NTg2NjMxNzQ5OFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9Igp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc2NzcyNTc2MDk5MzMsXCJuYW1lXCI6XCJxYS1wMy1zdGF0dXMtMTc5NzY3NzI1NzYwOTkzM1wiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9Igp9"
                     },
                     {
                       "name": "GET verified pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY2MzE3NDk4IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NTg2NjMxNzQ5OCxcIm5hbWVcIjpcInFhLXAzLXN0YXR1cy0xNzk3Njc1ODY2MzE3NDk4XCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0iCn0="
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU3NjA5OTMzIiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5NzY3NzI1NzYwOTkzMyxcIm5hbWVcIjpcInFhLXAzLXN0YXR1cy0xNzk3Njc3MjU3NjA5OTMzXCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0iCn0="
                     },
                     {
                       "name": "GET findByStatus pending",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC9maW5kQnlTdGF0dXM/c3RhdHVzPXBlbmRpbmciLAogICJzdGF0dXMiOiAyMDAsCiAgImJvZHkiOiAiW3tcImlkXCI6MTc5NzY3NTM3OCxcImNhdGVnb3J5XCI6e1wiaWRcIjoxNzk3Njc1Mzc4LFwibmFtZVwiOlwiZG9nXCJ9LFwibmFtZVwiOlwiaGVsbG8ga2l0eSB3aXRoIGZvcm0gdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cDovL2Zvby5iYXIuY29tLzFcIixcImh0dHA6Ly9mb28uYmFyLmNvbS8yXCJdLFwidGFnc1wiOlt7XCJpZFwiOjE3OTc2NzUzNzgsXCJuYW1lXCI6XCJzd2FnZ2VyLWNvZGVnZW4tcHl0aG9uLXBldC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6MzkzMTY1LFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjEsXCJuYW1lXCI6XCJEb2dzXCJ9LFwibmFtZVwiOlwiVXBkYXRlZFdvcmtmbG93RG9nLTM5MzE2NVwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9waG90bzEuanBnXCJdLFwidGFnc1wiOlt7XCJpZFwiOjEsXCJuYW1lXCI6XCJ0ZXN0LXRhZ1wifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjoxMDU1NDMzLFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjEsXCJuYW1lXCI6XCJEb2dzXCJ9LFwibmFtZVwiOlwiVXBkYXRlZFdvcmtmbG93RG9nLTEwNTU0MzNcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcGhvdG8xLmpwZ1wiXSxcInRhZ3NcIjpbe1wiaWRcIjoxLFwibmFtZVwiOlwidGVzdC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6MTc5NzY3NTgyOCxcImNhdGVnb3J5XCI6e1wiaWRcIjoxNzk3Njc1ODI4LFwibmFtZVwiOlwiZG9nXCJ9LFwibmFtZVwiOlwiaGVsbG8ga2l0eSB3aXRoIGZvcm0gdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cDovL2Zvby5iYXIuY29tLzFcIixcImh0dHA6Ly9mb28uYmFyLmNvbS8yXCJdLFwidGFnc1wiOlt7XCJpZFwiOjE3OTc2NzU4MjgsXCJuYW1lXCI6XCJzd2FnZ2VyLWNvZGVnZW4tcHl0aG9uLXBldC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6MTc5NzY3NTg2NjMxNzQ5OCxcIm5hbWVcIjpcInFhLXAzLXN0YXR1cy0xNzk3Njc1ODY2MzE3NDk4XCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn1dIgp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC9maW5kQnlTdGF0dXM/c3RhdHVzPXBlbmRpbmciLAogICJzdGF0dXMiOiAyMDAsCiAgImJvZHkiOiAiW3tcImlkXCI6MTc5NzY3NTgyOCxcImNhdGVnb3J5XCI6e1wiaWRcIjoxNzk3Njc1ODI4LFwibmFtZVwiOlwiZG9nXCJ9LFwibmFtZVwiOlwiaGVsbG8ga2l0eSB3aXRoIGZvcm0gdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cDovL2Zvby5iYXIuY29tLzFcIixcImh0dHA6Ly9mb28uYmFyLmNvbS8yXCJdLFwidGFnc1wiOlt7XCJpZFwiOjE3OTc2NzU4MjgsXCJuYW1lXCI6XCJzd2FnZ2VyLWNvZGVnZW4tcHl0aG9uLXBldC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6MzkzMTY1LFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjEsXCJuYW1lXCI6XCJEb2dzXCJ9LFwibmFtZVwiOlwiVXBkYXRlZFdvcmtmbG93RG9nLTM5MzE2NVwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9waG90bzEuanBnXCJdLFwidGFnc1wiOlt7XCJpZFwiOjEsXCJuYW1lXCI6XCJ0ZXN0LXRhZ1wifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjoxMDU1NDMzLFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjEsXCJuYW1lXCI6XCJEb2dzXCJ9LFwibmFtZVwiOlwiVXBkYXRlZFdvcmtmbG93RG9nLTEwNTU0MzNcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcGhvdG8xLmpwZ1wiXSxcInRhZ3NcIjpbe1wiaWRcIjoxLFwibmFtZVwiOlwidGVzdC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6OTQ3MDk1LFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjEsXCJuYW1lXCI6XCJEb2dzXCJ9LFwibmFtZVwiOlwiVXBkYXRlZFdvcmtmbG93RG9nLTk0NzA5NVwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9waG90bzEuanBnXCJdLFwidGFnc1wiOlt7XCJpZFwiOjEsXCJuYW1lXCI6XCJ0ZXN0LXRhZ1wifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjoxNzk3Njc3MjU3NjA5OTMzLFwibmFtZVwiOlwicWEtcDMtc3RhdHVzLTE3OTc2NzcyNTc2MDk5MzNcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwicGVuZGluZ1wifV0iCn0="
                     },
                     {
                       "name": "DELETE owned pet",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY2MzE3NDk4IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3Njc1ODY2MzE3NDk4XCJ9Igp9"
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU3NjA5OTMzIiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3Njc3MjU3NjA5OTMzXCJ9Igp9"
                     },
                     {
                       "name": "GET 404 after deletion",
                       "contentType": "application/json",
-                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc1ODY2MzE3NDk4IiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3Njc3MjU3NjA5OTMzIiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
                     }
                   ]
                 }
@@ -226,7 +226,7 @@
           ],
           "id": "db6f7b56a026324ddcc1-dee18a0d5d7719e47fe7",
           "file": "api_pet.spec.js",
-          "line": 93,
+          "line": 94,
           "column": 1
         }
       ]
@@ -234,8 +234,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-19T10:24:23.475Z",
-    "duration": 4360.466,
+    "startTime": "2026-12-19T10:47:34.339Z",
+    "duration": 5331.950000000001,
     "expected": 2,
     "skipped": 0,
     "unexpected": 0,

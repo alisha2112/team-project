@@ -1,0 +1,227 @@
+[
+  {
+    "mode": "saved-then-500",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:47:04.037Z",
+      "duration": 2346.443,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677225133722"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677225133722"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797677225133722"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677225133722"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677225133722"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677226253530"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677226253530"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797677226253530"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677226253530"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677226253530"
+      }
+    ],
+    "remaining": [],
+    "output": "\nRunning 2 tests using 1 worker\n\n(node:31964) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/2] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: 200\n    Received: 500\n\n      66 |       cleanupNeeded = true;\n      67 |       const post = await request.post('pet', { data: pet });\n    > 68 |       expect(post.status()).toBe(200);\n         |                             ^\n      69 |       expect(await record(post, 'POST pet', info)).toMatchObject(pet);\n      70 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n      71 |       pet.name += '-updated';\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:68:29\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\saved-then-500-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n(node:13688) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[2/2] [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення\n  2) [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: 200\n    Received: 500\n\n      100 |       cleanupNeeded = true;\n      101 |       const post = await request.post('pet', { data: pet });\n    > 102 |       expect(post.status()).toBe(200);\n          |                             ^\n      103 |       expect(await record(post, 'POST pending pet', info)).toMatchObject(pet);\n      104 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n      105 |       const list = await request.get('pet/findByStatus', { params: { status: 'pending' } });\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:102:29\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\saved-then-500-attachments\\api_pet-P3-API-02-findBySt-2b7eb-кт-і-GET-404-після-очищення-chromium\\error-context.md\n\n\n  2 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n    [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n"
+  },
+  {
+    "mode": "saved-then-disconnected",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:47:07.584Z",
+      "duration": 2471.639,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677228921383"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677228921383"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797677228921383"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677228921383"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677228921383"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677229935649"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677229935649"
+      },
+      {
+        "method": "DELETE",
+        "url": "/v2/pet/1797677229935649"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677229935649"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677229935649"
+      }
+    ],
+    "remaining": [],
+    "output": "\nRunning 2 tests using 1 worker\n\n(node:31620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/2] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: apiRequestContext.post: socket hang up (ECONNRESET)\n    Call log:\n      - → POST http://127.0.0.1:58674/v2/pet\n        - user-agent: Playwright/1.66.0 (x64; windows 10.0) node/24.24\n        - accept: application/json\n        - accept-encoding: gzip,deflate,br\n        - content-type: application/json\n        - content-length: 128\n\n\n      65 |       // POST can store the pet even when its response fails or is lost.\n      66 |       cleanupNeeded = true;\n    > 67 |       const post = await request.post('pet', { data: pet });\n         |                                  ^\n      68 |       expect(post.status()).toBe(200);\n      69 |       expect(await record(post, 'POST pet', info)).toMatchObject(pet);\n      70 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:67:34\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\saved-then-disconnected-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n(node:21048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[2/2] [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення\n  2) [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n\n    Error: apiRequestContext.post: socket hang up (ECONNRESET)\n    Call log:\n      - → POST http://127.0.0.1:58674/v2/pet\n        - user-agent: Playwright/1.66.0 (x64; windows 10.0) node/24.24\n        - accept: application/json\n        - accept-encoding: gzip,deflate,br\n        - content-type: application/json\n        - content-length: 128\n\n\n       99 |     try {\n      100 |       cleanupNeeded = true;\n    > 101 |       const post = await request.post('pet', { data: pet });\n          |                                  ^\n      102 |       expect(post.status()).toBe(200);\n      103 |       expect(await record(post, 'POST pending pet', info)).toMatchObject(pet);\n      104 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:101:34\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\saved-then-disconnected-attachments\\api_pet-P3-API-02-findBySt-2b7eb-кт-і-GET-404-після-очищення-chromium\\error-context.md\n\n\n  2 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n    [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n"
+  },
+  {
+    "mode": "rejected-without-store",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:47:11.212Z",
+      "duration": 2179.0769999999998,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677232244093"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677232244093"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677233257978"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677233257978"
+      }
+    ],
+    "remaining": [],
+    "output": "\nRunning 2 tests using 1 worker\n\n(node:35824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/2] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: 200\n    Received: 500\n\n      66 |       cleanupNeeded = true;\n      67 |       const post = await request.post('pet', { data: pet });\n    > 68 |       expect(post.status()).toBe(200);\n         |                             ^\n      69 |       expect(await record(post, 'POST pet', info)).toMatchObject(pet);\n      70 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n      71 |       pet.name += '-updated';\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:68:29\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\rejected-without-store-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n(node:28164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[2/2] [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення\n  2) [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: 200\n    Received: 500\n\n      100 |       cleanupNeeded = true;\n      101 |       const post = await request.post('pet', { data: pet });\n    > 102 |       expect(post.status()).toBe(200);\n          |                             ^\n      103 |       expect(await record(post, 'POST pending pet', info)).toMatchObject(pet);\n      104 |       expect(await readPet(request, pet, info)).toMatchObject(pet);\n      105 |       const list = await request.get('pet/findByStatus', { params: { status: 'pending' } });\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:102:29\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\rejected-without-store-attachments\\api_pet-P3-API-02-findBySt-2b7eb-кт-і-GET-404-після-очищення-chromium\\error-context.md\n\n\n  2 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n    [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n"
+  },
+  {
+    "mode": "foreign-record",
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-12-19T10:47:14.711Z",
+      "duration": 2275.941,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677235780695"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677235780695"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677236890385"
+      },
+      {
+        "method": "POST",
+        "url": "/v2/pet"
+      },
+      {
+        "method": "GET",
+        "url": "/v2/pet/1797677236890385"
+      }
+    ],
+    "remaining": [
+      {
+        "id": 1797677235780695,
+        "name": "not-owned-by-this-test",
+        "photoUrls": [
+          "https://example.com/qa-pet.png"
+        ],
+        "status": "available"
+      },
+      {
+        "id": 1797677236890385,
+        "name": "not-owned-by-this-test",
+        "photoUrls": [
+          "https://example.com/qa-pet.png"
+        ],
+        "status": "pending"
+      }
+    ],
+    "output": "\nRunning 2 tests using 1 worker\n\n(node:11196) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[1/2] [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404\n  1) [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n\n    Error: Delete only a record owned by this test\n\n    expect(received).toContain(expected) // indexOf\n\n    Expected value: \"not-owned-by-this-test\"\n    Received array: [\"qa-p3-crud-1797677235780695\", \"qa-p3-crud-1797677235780695\"]\n\n      42 |   const body = await current.json();\n      43 |   const ownedNames = [pet.name, pet.name.replace(/-updated$/, '')];\n    > 44 |   expect(ownedNames, 'Delete only a record owned by this test').toContain(body.name);\n         |                                                                 ^\n      45 |   expect(body.photoUrls, 'Owned photo marker must match').toEqual(pet.photoUrls);\n      46 |   const deleted = await request.delete(`pet/${pet.id}`);\n      47 |   await record(deleted, 'DELETE owned pet', info);\n        at deletePet (E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:44:65)\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:90:40\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\foreign-record-attachments\\api_pet-P3-API-01-повний-C-aa1ff-ET-→-PUT-→-DELETE-→-GET-404-chromium\\error-context.md\n\n\n(node:8068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n\n[2/2] [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення\n  2) [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n\n    Error: Delete only a record owned by this test\n\n    expect(received).toContain(expected) // indexOf\n\n    Expected value: \"not-owned-by-this-test\"\n    Received array: [\"qa-p3-status-1797677236890385\", \"qa-p3-status-1797677236890385\"]\n\n      42 |   const body = await current.json();\n      43 |   const ownedNames = [pet.name, pet.name.replace(/-updated$/, '')];\n    > 44 |   expect(ownedNames, 'Delete only a record owned by this test').toContain(body.name);\n         |                                                                 ^\n      45 |   expect(body.photoUrls, 'Owned photo marker must match').toEqual(pet.photoUrls);\n      46 |   const deleted = await request.delete(`pet/${pet.id}`);\n      47 |   await record(deleted, 'DELETE owned pet', info);\n        at deletePet (E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:44:65)\n        at E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\tests\\api_pet.spec.js:114:26\n\n    Error Context: ..\\tmp\\pr13\\review-failure-cleanup\\foreign-record-attachments\\api_pet-P3-API-02-findBySt-2b7eb-кт-і-GET-404-після-очищення-chromium\\error-context.md\n\n\n  2 failed\n    [chromium] › tests\\api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 \n    [chromium] › tests\\api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення \n"
+  }
+]

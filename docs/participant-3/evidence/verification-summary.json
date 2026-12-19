@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "apiStats": {
-    "startTime": "2026-12-19T10:24:23.475Z",
-    "duration": 4360.466,
+    "startTime": "2026-12-19T10:47:34.339Z",
+    "duration": 5331.950000000001,
     "expected": 2,
     "skipped": 0,
     "unexpected": 0,
@@ -16,10 +16,12 @@
     "unexpected": 0,
     "flaky": 0
   },
-  "apiSourceSHA256": "ddaa34c591fc76e07c035dea48df87b2ebef52153528b4794ec17e0802ed8ea7",
+  "apiSourceSHA256": "9b5f36d904bf7aec50a4fd42a084a070c89917d20e80d0a62e6c7bcffdfac053",
   "localBranch": "feat/participant3-api-pet",
-  "localCommit": "c4d35196400ef5f506ad6ad87fa6c10145d3ad26",
   "remotePublished": true,
   "expectedMockFailures": 2,
-  "reviewedParticipant2Commit": "42d447573042ed55190c2c90119ce9cfce217fe4"
+  "reviewedParticipant2Commit": "42d447573042ed55190c2c90119ce9cfce217fe4",
+  "baseCommitAtVerification": "1afc81616082f6bdccde66f8848c1d988d2e3f7f",
+  "failureCleanupRegressionModes": 4,
+  "note": "Локальна перевірка нової версії API-файла, визначеної apiSourceSHA256; стан CI актуального коміту див. у PR №5."
 }

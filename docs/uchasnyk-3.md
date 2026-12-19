@@ -21,7 +21,7 @@
 
 `tests/api_pet.spec.js` містить рівно два тести: повний CRUD та findByStatus для власного pending-об’єкта. Негативний GET 404 перевіряє відсутній ID після очищення. Некоректний status у findByStatus не має очікування 404.
 
-Фінальний локальний прогін: **2 Passed, 0 Failed, 0 Skipped**, 4.4 с; один worker, chromium, Playwright 1.66.0. Джерело: `evidence/playwright-results.json`, фактичний HTML: `playwright-report/index.html`.
+Фінальний локальний прогін: **2 Passed, 0 Failed, 0 Skipped**, 5.3 с; один worker, chromium, Playwright 1.66.0. Джерело: `evidence/playwright-results.json`, фактичний HTML: `playwright-report/index.html`.
 
 Окремий експеримент KEEP_PET=1 тимчасово пропустив DELETE. Створений автотестом ID `1797238694035788` прочитано через Swagger: GET 200, ті самі name/photoUrls/status. Доказ: `evidence/sync-swagger.png`. Потім DELETE 200 → GET 404; нормальний режим повторно перевірено обома тестами.
 
@@ -40,3 +40,6 @@
 
 
 Файли для перегляду в GitHub: [Word-звіт](participant-3/report.docx), [докази](participant-3/evidence/), [HTML локального прогону](participant-3/playwright-report/index.html). Ці посилання відносні до каталогу docs спільного репозиторію.
+
+
+Додаткове рев’ю: cleanupNeeded встановлюється до POST, тому після 500 або розриву з’єднання виконується перевірене резервне очищення. Чотири контрольні режими імітатора для обох тестів підтвердили: власні записи очищено, відсутні та сторонні не видаляються. Доказ: `participant-3/evidence/failure-cleanup-regression.json` у GitHub.
