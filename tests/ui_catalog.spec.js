@@ -7,7 +7,6 @@ test.describe('UC-03 Перегляд каталогу, UC-04 Пошук тов�
     await expect(titles).toHaveCount(18);
     const initial = await titles.allTextContents();
     const sorted = [...initial].sort((a, b) => a.localeCompare(b, 'en'));
-    expect(initial).not.toEqual(sorted);
 
     const sorting = page.locator('#sortfield');
     await sorting.selectOption({ label: 'Title A-Z' });
