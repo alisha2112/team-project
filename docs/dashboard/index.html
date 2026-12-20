@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>QA-дашборд команди</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: light-dark(#f4f4f2, #0b0b0b); --card: light-dark(#fff, #191919);
+    --ink: light-dark(#191919, #efefef); --muted: light-dark(#5c5c5c, #a6a6a6);
+    --line: light-dark(#e2e2e2, #303030);
+    --good: #0aac23; --bad: #dc3c3d; --skip: light-dark(#c2c2c2, #5a5a5a);
+    --ui: light-dark(#257de0, #338ced); --api: light-dark(#f47230, #e76624);
+    --lat5: light-dark(#84b9f3, #1b64be); --lat50: light-dark(#257de0, #6aabf1);
+    --p5: light-dark(#f9bb97, #9c4a1f); --p50: #f47230;
+    --m5: light-dark(#f2a3a3, #8c2c2d); --m50: #dc3c3d;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 28px 20px 40px; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 19px; line-height: 1.3; margin: 0 0 4px; }
+  p { margin: 0; }
+  .sub, .note { color: var(--muted); font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 22px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .note { margin-top: auto; }
+  .plot { position: relative; height: 300px; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .pair .plot { height: 250px; }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; }
+  .key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .kpi { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .kpi b { display: block; font-size: 28px; line-height: 1.1; }
+  .kpi span { font-size: 13px; color: var(--muted); }
+  .rel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 18px; align-items: center; }
+  .rel .plot { height: 210px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; } td:nth-child(n+2), th:nth-child(n+2) { text-align: right; }
+  a { color: inherit; }
+  @media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 480px) { .rel, .pair { grid-template-columns: minmax(0, 1fr); } .kpi b { font-size: 23px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>QA-дашборд: AcademyBugs і Swagger Petstore</h1>
+  <p class="sub">Командний проєкт «Якість програмного забезпечення та тестування», ІПЗ, 4 курс. Дані станом на 20.12.2026.</p>
+
+  <div class="grid">
+    <section>
+      <div><h2>1. Статус автотестів у GitHub Actions</h2><p class="sub" id="ci-sub"></p></div>
+      <div class="pair"><div class="plot"><canvas id="ci-ui"></canvas></div><div class="plot"><canvas id="ci-api"></canvas></div></div>
+      <div class="key"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--bad)"></i>Failed</span><span><i style="background:var(--skip)"></i>Skipped</span></div>
+      <p class="note" id="ci-note"></p>
+    </section>
+
+    <section>
+      <div><h2>2. Дефекти за критичністю</h2><p class="sub" id="bug-sub"></p></div>
+      <div class="plot"><canvas id="bugs"></canvas></div>
+      <div class="key"><span><i style="background:var(--ui)"></i>UI Frontend (AcademyBugs)</span><span><i style="background:var(--api)"></i>Backend API (Petstore)</span></div>
+      <p class="note" id="bug-note"></p>
+    </section>
+
+    <section>
+      <div><h2>3. Час відгуку API: 5 RPS проти 50 RPS</h2><p class="sub">GET /store/inventory, мс. Прогони 20.12.2026, 12:44</p></div>
+      <div class="plot"><canvas id="latency"></canvas></div>
+      <div class="key"><span><i style="background:var(--lat5)"></i>лівий стовпчик: 5 RPS (50 запитів)</span><span><i style="background:var(--lat50)"></i>правий стовпчик: 50 RPS (1000 запитів)</span></div>
+      <p class="note">p95 і max виділено кольором. На 50 RPS p95 майже не змінився й у 2,4 раза нижчий за поріг SLA. Медіана на 5 RPS навіть вища, тож сповільнення від навантаження не видно.</p>
+    </section>
+
+    <section>
+      <div><h2>4. Надійність сервера під стресом</h2><p class="sub">Усі шість прогонів 50 RPS × 20 с</p></div>
+      <div class="kpi" id="kpi"></div>
+      <div class="rel"><div class="plot"><canvas id="rel"></canvas></div><div id="runs"></div></div>
+      <div class="key"><span><i style="background:var(--good)"></i>200 OK</span><span><i style="background:var(--bad)"></i>Таймаут</span></div>
+      <p class="note">SLA: помилок &lt; 1 %. 16.12 поріг порушено в кожному з трьох прогонів, 20.12 – у жодному (PB-01, плаваючий дефект). Таймаути в Artillery 2.0.34 записані як errors.ERR_SOCKET_TIMEOUT.</p>
+    </section>
+  </div>
+</main>
+
+<script src="chart.umd.min.js"></script>
+<script src="data.js"></script>
+<script>
+{
+  const D = window.DASHBOARD;
+  const $ = (id) => document.getElementById(id);
+  const probe = document.body.appendChild(document.createElement('i'));
+  const css = (name) => { probe.style.color = `var(${name})`; return getComputedStyle(probe).color; };
+  const num = (value) => String(value).replace('.', ',');
+  let charts = [];
+
+  // Числа над стовпчиками.
+  const barLabels = { id: 'barLabels', afterDatasetsDraw(chart) {
+    const { ctx } = chart;
+    ctx.save(); ctx.fillStyle = css('--ink'); ctx.font = '600 12px system-ui, sans-serif'; ctx.textAlign = 'center';
+    chart.data.datasets.forEach((set, i) => chart.getDatasetMeta(i).data.forEach((bar, j) => {
+      ctx.fillText(num(set.data[j]), bar.x, bar.y - 6);
+    }));
+    ctx.restore();
+  } };
+  // Горизонтальна лінія порогу SLA.
+  const slaLine = { id: 'slaLine', afterDatasetsDraw(chart) {
+    const { ctx, chartArea: a, scales: { y } } = chart; const at = y.getPixelForValue(D.sla.p95);
+    ctx.save(); ctx.strokeStyle = ctx.fillStyle = css('--bad'); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(a.left, at); ctx.lineTo(a.right, at); ctx.stroke();
+    ctx.fillStyle = css('--ink'); ctx.font = '600 12px system-ui, sans-serif'; ctx.fillText(`Поріг SLA для p95: ${D.sla.p95} мс`, a.left + 6, at - 7);
+    ctx.restore();
+  } };
+  const centerText = (title, value) => ({ id: 'centerText', afterDraw(chart) {
+    const { ctx, chartArea: a } = chart; const x = (a.left + a.right) / 2; const y = (a.top + a.bottom) / 2;
+    ctx.save(); ctx.textAlign = 'center'; ctx.fillStyle = css('--ink');
+    ctx.font = '700 26px system-ui, sans-serif'; ctx.fillText(value, x, y + 2);
+    ctx.font = '13px system-ui, sans-serif'; ctx.fillStyle = css('--muted'); ctx.fillText(title, x, y + 22);
+    ctx.restore();
+  } });
+
+  function draw() {
+    charts.forEach((chart) => chart.destroy()); charts = [];
+    Chart.defaults.font.family = 'system-ui, sans-serif'; Chart.defaults.color = css('--muted');
+    Chart.defaults.animation = false; Chart.defaults.maintainAspectRatio = false; Chart.defaults.plugins.legend.display = false;
+    const add = (id, config) => charts.push(new Chart($(id), config));
+    const ring = (type, labels, data, colors, extra = {}) => ({ type, data: { labels, datasets: [{ data, backgroundColor: colors.map(css), borderColor: css('--card'), borderWidth: data.filter(Boolean).length > 1 ? 2 : 0 }] }, ...extra });
+    const axes = (max, title) => ({
+      x: { grid: { display: false }, border: { color: css('--line') } },
+      y: { beginAtZero: true, max, grid: { color: css('--line') }, border: { display: false }, ticks: { precision: 0 }, title: { display: true, text: title } },
+    });
+
+    for (const [key, title] of [['ui', 'UI-тести'], ['api', 'API-тести']]) {
+      const r = D.ci[key]; const total = r.passed + r.failed + r.skipped;
+      add(`ci-${key}`, ring('doughnut', ['Passed', 'Failed', 'Skipped'], [r.passed, r.failed, r.skipped], ['--good', '--bad', '--skip'],
+        { options: { cutout: '68%' }, plugins: [centerText(title, `${r.passed} з ${total}`)] }));
+    }
+
+    const levels = ['Critical', 'Major', 'Minor'];
+    const count = (module) => levels.map((level) => D.bugs.filter((bug) => bug.module === module && bug.severity === level).length);
+    const bar = (label, data, colors) => ({ label, data, backgroundColor: colors, borderRadius: 4, maxBarThickness: 46, categoryPercentage: 0.7, barPercentage: 0.92 });
+    add('bugs', { type: 'bar', plugins: [barLabels], options: { scales: axes(4, 'Кількість дефектів') }, data: { labels: levels,
+      datasets: [bar('UI Frontend', count('ui'), css('--ui')), bar('Backend API', count('api'), css('--api'))] } });
+
+    const metrics = ['min', 'median', 'mean', 'p95', 'max'];
+    const shades = (base, p95, max) => [base, base, base, p95, max].map(css);
+    add('latency', { type: 'bar', plugins: [barLabels, slaLine], options: { scales: axes(600, 'Час відгуку, мс') }, data: { labels: metrics,
+      datasets: [bar('5 RPS', metrics.map((m) => D.latency.warmup[m]), shades('--lat5', '--p5', '--m5')),
+        bar('50 RPS', metrics.map((m) => D.latency.stress[m]), shades('--lat50', '--p50', '--m50'))] } });
+
+    const ok = D.stressRuns.reduce((sum, run) => sum + run.ok, 0);
+    const lost = D.stressRuns.reduce((sum, run) => sum + run.timeouts, 0);
+    add('rel', ring('pie', ['200 OK', 'Таймаут'], [ok, lost], ['--good', '--bad']));
+    return { ok, lost, total: ok + lost };
+  }
+
+  const sum = draw();
+  const main = D.stressRuns.find((run) => run.main);
+  const pct = (part, total) => `${num((part / total * 100).toFixed(2).replace(/\.?0+$/, ''))} %`;
+  const rps = (run) => num((run.ok / D.stressSeconds).toFixed(1).replace(/\.0$/, ''));
+  const worst = Math.max(...D.stressRuns.map((run) => run.timeouts / (run.ok + run.timeouts)));
+  $('ci-sub').innerHTML = `Прогін <a href="${D.ci.url}">${D.ci.run}</a>: ${D.ci.label}`;
+  $('ci-note').textContent = D.ci.note;
+  $('bug-sub').textContent = `Усього ${D.bugs.length}: ${D.bugs.filter((b) => b.module === 'ui').length} в інтерфейсі, ${D.bugs.filter((b) => b.module === 'api').length} в API`;
+  $('bug-note').textContent = D.bugs.map((b) => `${b.id}: ${b.title}`).join('. ') + '.';
+  $('kpi').innerHTML = [[pct(sum.ok, sum.total), `успішних: ${sum.ok} з ${sum.total}`], [pct(worst, 1), 'таймаутів у найгіршому прогоні'],
+    [`${Math.min(...D.stressRuns.map((r) => +rps(r).replace(',', '.'))).toString().replace('.', ',')}–${rps(main)}`, 'успішних запитів за секунду']]
+    .map(([value, label]) => `<div><b>${value}</b><span>${label}</span></div>`).join('');
+  $('runs').innerHTML = `<table><thead><tr><th>Прогін</th><th>Таймаути</th><th>SLA</th></tr></thead><tbody>${D.stressRuns.map((run) => {
+    const rate = run.timeouts / (run.ok + run.timeouts) * 100;
+    return `<tr><td>${run.when}</td><td>${run.timeouts} (${num(rate.toFixed(1))} %)</td><td>${rate < D.sla.errorRate ? 'виконано' : 'порушено'}</td></tr>`;
+  }).join('')}</tbody></table>`;
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+}
+</script>
+</body>
+</html>

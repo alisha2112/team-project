@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-20T10:43:03.000Z",
+  "requests": 1000,
+  "failed": 4,
+  "failures": [
+    {
+      "stuckAt": "TLS",
+      "dns": 2,
+      "tcp": 125,
+      "error": "SOCKET_TIMEOUT",
+      "failedAt": 20129
+    },
+    {
+      "stuckAt": "TLS",
+      "dns": 3,
+      "tcp": 128,
+      "error": "SOCKET_TIMEOUT",
+      "failedAt": 20160
+    },
+    {
+      "stuckAt": "TLS",
+      "dns": 3,
+      "tcp": 135,
+      "error": "SOCKET_TIMEOUT",
+      "failedAt": 20141
+    },
+    {
+      "stuckAt": "TLS",
+      "dns": 3,
+      "tcp": 127,
+      "error": "SOCKET_TIMEOUT",
+      "failedAt": 20150
+    }
+  ]
+}
