@@ -29,9 +29,9 @@
 
 ## Інтеграція та залежності
 
-Перевірено main `101fed23dc646681f8a67dae66d19e1cb77ceaeb` репозиторію https://github.com/alisha2112/team-project. Локальна гілка внеску: `feat/participant3-api-pet`. Гілку опубліковано, створено [PR №5](https://github.com/alisha2112/team-project/pull/5). [GitHub Actions](https://github.com/alisha2112/team-project/actions/runs/50476902769) для коду c4d35196400e завершився успішно. Схвалення колегою та merge не виконувалися.
+Початковою базою внеску був main `101fed23dc646681f8a67dae66d19e1cb77ceaeb` репозиторію https://github.com/alisha2112/team-project. Локальна гілка внеску: `feat/participant3-api-pet`. Гілку опубліковано, створено [PR №5](https://github.com/alisha2112/team-project/pull/5). [GitHub Actions](https://github.com/alisha2112/team-project/actions/runs/50476902769) для коду c4d35196400e завершився успішно. 20.12.2026 схвалення alisha2112 отримано для 9f33fdb; PR №5 злито в main, merge-коміт 2bd0a4d.
 
-Рев’ю учасника 2 виконано 19.12.2026: коміт 42d447573042ed55190c2c90119ce9cfce217fe4, два оригінальні UI-тести пройшли (13.4 с), блокувальних зауважень немає. Неблокувальна рекомендація і межі перевірки — у `docs/review-participant-2.md`. GitHub Approve не надсилався.
+Рев’ю учасника 2 завершено 20.12.2026 для актуального коміту `a5057b488be0170c5171bc6ac6ea3df2e8ccbcf5`: два UI-тести пройшли за 12.5 с, попередню рекомендацію враховано. [Офіційне APPROVED від mdcher](https://github.com/alisha2112/team-project/pull/4#pullrequestreview-6429340420) опубліковано. PR №4 злито власницею репозиторію. Історію перевірок наведено в [документі рев’ю](review-participant-2.md).
 
 У main присутній package-lock.json для Playwright 1.66.0; workflow використовує npm ci. Раніше записане зауваження про відсутність lock-файла було помилковим і виправлено під час підготовки PR. Локальний Passed не підміняє GitHub Actions.
 
@@ -43,3 +43,14 @@
 
 
 Додаткове рев’ю: cleanupNeeded встановлюється до POST, тому після 500 або розриву з’єднання виконується перевірене резервне очищення. Чотири контрольні режими імітатора для обох тестів підтвердили: власні записи очищено, відсутні та сторонні не видаляються. Доказ: `participant-3/evidence/failure-cleanup-regression.json` у GitHub.
+
+
+Підтверджений стан main перед додатковим PR від 20.12.2026: PR №5 — Merged; PR №4 офіційно схвалено від mdcher для a5057b4. CI PR №5 — 4 Passed. CI main після злиття ([run 50606142647](https://github.com/alisha2112/team-project/actions/runs/50606142647)) — 5 Passed, 1 Failed (TC-03 tests/ui_cart.spec.js); обидва API-тести пройшли. Фінальний Word-звіт містить фактичні скриншоти схвалень, злиття та обох CI.
+
+
+## Додатковий PR за фінальним рев’ю
+
+Оновлено Word-звіт і фактичні докази схвалень, злиття PR №5 та історичного невдалого CI main. У TC-03 додано звичайний вибір Functional only, очікування завантаження рядка кошика до 15 с та перевірку єдиного Blue Tshirt з кількістю 1. HTTP-відповіді сайта та cookies захисту не підміняються; невдале завантаження кошика надалі спричиняє Fail. Поточний CI цього додаткового PR перевіряється окремо від історичного run 50606142647.
+
+
+Поточне виправлення опубліковано в [PR №6](https://github.com/alisha2112/team-project/pull/6). [CI виправленого коду d3b335ff81e0](https://github.com/alisha2112/team-project/actions/runs/50608272027) — **6 Passed за 11.4 с**. API-код не змінено; PR №6 очікує рев’ю та злиття, тому історичний результат main 2bd0a4d збережено окремо.

@@ -1,0 +1,17 @@
+{
+  "number": 5,
+  "url": "https://github.com/alisha2112/team-project/pull/5",
+  "merged": true,
+  "mergedAt": "2026-12-20T09:12:53Z",
+  "mergeCommit": "2bd0a4dfbffd4c20d70ef7ee5d682df18390da85",
+  "mergedBy": "mdcher",
+  "head": "9f33fdb182470a9f03ea80f65d1bd9242d30c604",
+  "reviews": [
+    {
+      "user": "alisha2112",
+      "state": "APPROVED",
+      "commit": "9f33fdb182470a9f03ea80f65d1bd9242d30c604",
+      "url": "https://github.com/alisha2112/team-project/pull/5#pullrequestreview-6425558478"
+    }
+  ]
+}

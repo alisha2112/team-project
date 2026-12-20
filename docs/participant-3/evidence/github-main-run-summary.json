@@ -1,0 +1,16 @@
+{
+  "jobId": 156151769385,
+  "lines": [
+    "2026-12-20T09:14:03.1900415Z Running 6 tests using 1 worker",
+    "2026-12-20T09:14:03.5683641Z   ✓  1 [chromium] › tests/api_pet.spec.js:57:1 › P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404 (98ms)",
+    "2026-12-20T09:14:03.6249474Z   ✓  2 [chromium] › tests/api_pet.spec.js:94:1 › P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення (55ms)",
+    "2026-12-20T09:14:06.7658177Z   ✓  3 [chromium] › tests/ui_cart.spec.js:4:3 › UC-01 Перегляд картки товару, UC-02 Керування кошиком (AcademyBugs) › TC-01 Перехід у картку товару DNK Yellow Shoes (3.0s)",
+    "2026-12-20T09:14:32.7946156Z   ✓  7 [chromium] › tests/ui_catalog.spec.js:4:3 › UC-03 Перегляд каталогу, UC-04 Пошук товарів (AcademyBugs) › TC-05 Сортування всіх товарів за назвою від A до Z (2.6s)",
+    "2026-12-20T09:14:35.3638516Z   ✓  8 [chromium] › tests/ui_catalog.spec.js:17:3 › UC-03 Перегляд каталогу, UC-04 Пошук товарів (AcademyBugs) › TC-07 Пошук Flamingo через Product Search (2.6s)",
+    "2026-12-20T09:14:35.4166266Z   1 failed",
+    "2026-12-20T09:14:35.4167368Z   5 passed (32.3s)",
+    "2026-12-20T09:14:36.4049912Z Artifact playwright-report.zip successfully finalized. Artifact ID 17358252109",
+    "2026-12-20T09:14:36.4050658Z Artifact playwright-report has been successfully uploaded! Final size is 4432724 bytes. Artifact ID is 17358252109",
+    "2026-12-20T09:14:36.4054804Z Artifact download URL: https://github.com/alisha2112/team-project/actions/runs/50606142647/artifacts/17358252109"
+  ]
+}
