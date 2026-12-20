@@ -27,7 +27,7 @@ Performance & Analytics QA. Об'єкт: [Swagger Petstore](https://petstore.swa
 
 ## Автотести /store
 
-Файл `tests/api_store.spec.js`. Прогін `--repeat-each=5` дав 10/10 і 16.12, і 20.12. Разом із тестами колег 20.12 локально пройшли всі 8 тестів проєкту. Браузер для цих двох тестів не запускається: HTTP-запити надсилає сам Playwright (`request`).
+Файл `tests/api_store.spec.js`. Прогін `--repeat-each=5` дав 10/10 і 16.12, і 20.12. Разом із тестами колег 20.12 локально пройшли всі 8 тестів проєкту. Після злиття всіх PR фінальний прогін GitHub Actions на `main` ([50678436941](https://github.com/alisha2112/team-project/actions/runs/50678436941)) теж дав 8 passed за 12,6 с. Браузер для цих двох тестів не запускається: HTTP-запити надсилає сам Playwright (`request`).
 
 `baseURL` у `playwright.config.js` записаний без кінцевого `/`. Через це шлях `/store/...` перетворюється на `https://petstore.swagger.io/store/...`: «/v2» губиться, і сервер відповідає 404. У `api_store.spec.js` адресу задано через `test.use` з кінцевим `/`, а шляхи записано без початкового `/`.
 
@@ -112,7 +112,7 @@ Performance & Analytics QA. Об'єкт: [Swagger Petstore](https://petstore.swa
 
 | Віджет | Що показує | Джерело |
 |---|---|---|
-| 1. Кільцеві діаграми | Passed / Failed / Skipped, окремо UI і API | Прогін GitHub Actions |
+| 1. Кільцеві діаграми | Passed / Failed / Skipped, окремо UI і API | Фінальний прогін GitHub Actions на `main`: UI 4/4, API 4/4 |
 | 2. Стовпчики | 6 дефектів: Major 5, Minor 1, Critical 0 | BR-01–BR-04, P3-BR-01, PB-01 |
 | 3. Згруповані стовпчики | min, median, mean, p95, max на 5 і 50 RPS, лінія SLA 500 мс | Основна пара прогонів |
 | 4. KPI і секторна діаграма | Успішні запити проти таймаутів, запити за секунду | Усі шість стрес-прогонів |

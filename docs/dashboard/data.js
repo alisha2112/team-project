@@ -1,14 +1,13 @@
 // Дані дашборда. Графіки в index.html будуються лише з цього файлу.
-// Після злиття всіх гілок оновити блок ci: номер, посилання й кількості з фінального прогону main.
 window.DASHBOARD = {
-  // Віджет 1. Джерело: журнал прогону GitHub Actions.
+  // Віджет 1. Джерело: журнал фінального прогону GitHub Actions на main.
   ci: {
-    run: '50608784688',
-    url: 'https://github.com/alisha2112/team-project/actions/runs/50608784688',
-    label: 'PR #6, гілка fix/participant3-final-review, 20.12.2026',
+    run: '50678436941',
+    url: 'https://github.com/alisha2112/team-project/actions/runs/50678436941',
+    label: 'main після злиття всіх PR (коміт fd45064), 20.12.2026',
     ui: { passed: 4, failed: 0, skipped: 0 }, // TC-01, TC-03, TC-05, TC-07
-    api: { passed: 2, failed: 0, skipped: 0 }, // P3-API-01, P3-API-02
-    note: 'Тестів /store (TC-S01, TC-S02) тут ще немає: їхню гілку не злито. Локально 20.12.2026 пройшли всі 8 тестів.',
+    api: { passed: 4, failed: 0, skipped: 0 }, // P3-API-01, P3-API-02, TC-S01, TC-S02
+    note: 'Усі 8 тестів проєкту пройшли в GitHub Actions за 12,6 с.',
   },
 
   // Віджет 2. Джерело: docs/uchasnyk-1.md, uchasnyk-2.md, uchasnyk-4.md, звіт Учасника 3.
