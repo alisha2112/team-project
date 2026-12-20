@@ -5,7 +5,10 @@
   "scripts": {
     "test": "playwright test",
     "test:ui": "playwright test tests/ui_",
-    "report": "playwright show-report"
+    "test:api": "playwright test tests/api_",
+    "report": "playwright show-report",
+    "load:warmup": "node -e \"require('fs').mkdirSync('load-reports',{recursive:true})\" && npx -y artillery@2.0.34 run -e warmup --output load-reports/warmup.json load-test.yml",
+    "load:stress": "node -e \"require('fs').mkdirSync('load-reports',{recursive:true})\" && npx -y artillery@2.0.34 run -e stress --output load-reports/stress.json load-test.yml"
   },
   "repository": {
     "type": "git",

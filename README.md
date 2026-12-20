@@ -17,6 +17,8 @@ tests/ui_catalog.spec.js           Учасник 2: каталог, фільт�
 tests/api_pet.spec.js              Учасник 3: CRUD /pet, findByStatus
 tests/api_store.spec.js            Учасник 4: /store/order, /store/inventory
 load-test.yml                      Учасник 4: Warm-up 5 RPS і Stress 50 RPS
+docs/load-results/                 Учасник 4: JSON-результати прогонів Artillery
+docs/dashboard/                    Учасник 4: фінальний QA-дашборд
 ```
 
 ## Як запустити
@@ -27,6 +29,19 @@ npx playwright install chromium
 npx playwright test          # усі тести
 npx playwright show-report   # HTML-звіт
 ```
+
+Навантажувальні прогони (Artillery, 1 запит `GET /store/inventory` на віртуального користувача):
+
+```bash
+npm run load:warmup   # Warm-up: 5 RPS × 10 с = 50 запитів
+npm run load:stress   # Stress: 50 RPS × 20 с = 1000 запитів
+```
+
+Останній результат лягає в `load-reports/` (тека в `.gitignore`), збережені прогони – у `docs/load-results/`. Блок `Checks:` наприкінці прогону перевіряє SLA: p95 ≤ 500 мс і помилок < 1 %. Artillery запускається через `npx artillery@2.0.34`, а не з `devDependencies`: з ним `node_modules` росте з 19 до 524 МБ, і CI ставив би його на кожен прогін, хоча навантаження в CI не запускаємо.
+
+QA-дашборд: відкрити `docs/dashboard/index.html` у браузері (інтернет не потрібен).
+
+API-тести задають `baseURL` із кінцевим `/` через `test.use` і пишуть шляхи без початкового `/`. З `https://petstore.swagger.io/v2` із конфігу запит `/pet/1` іде на `https://petstore.swagger.io/pet/1`, без `/v2`, і отримує 404.
 
 ## Правила роботи
 

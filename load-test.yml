@@ -1,0 +1,41 @@
+# Учасник 4: навантажувальне тестування Swagger Petstore, ендпоінт GET /store/inventory.
+# Кожен віртуальний користувач робить рівно 1 запит, тому кількість запитів = arrivalRate × duration.
+#
+#   npm run load:warmup   Warm-up: 5 RPS × 10 с  = 50 запитів
+#   npm run load:stress   Stress:  50 RPS × 20 с = 1000 запитів
+# JSON-звіти пишуться в load-reports/ (тека в .gitignore). Команда «artillery report» в Artillery 2.x
+# більше не генерує HTML (лише друкує «deprecated»), тому графіки будуємо в дашборді з цих JSON.
+#
+# SLA (критерії приймання): p95 ≤ 500 мс і частка помилок < 1 %.
+# Наприкінці прогону Artillery друкує блок «Checks:»: порушену умову позначено «fail», код виходу 1.
+config:
+  target: https://petstore.swagger.io/v2
+  http:
+    # Запит без відповіді понад 10 с обривається. Назва помилки залежить від того, де він завис:
+    #   errors.ETIMEDOUT          – запит надіслано, відповіді немає (так було в методичці);
+    #   errors.ERR_SOCKET_TIMEOUT – мовчить саме з'єднання, наприклад не завершився TLS.
+    timeout: 10
+  environments:
+    warmup:
+      phases:
+        - name: Warm-up 5 RPS
+          duration: 10
+          arrivalRate: 5
+    stress:
+      phases:
+        - name: Stress 50 RPS
+          duration: 20
+          arrivalRate: 50
+  plugins:
+    ensure: {} # в Artillery 2.0.34 без цього рядка секцію ensure мовчки ігнорують
+  # Умови записані явно: вбудований maxErrorRate перевіряє «≤», а наш SLA вимагає строго «< 1 %».
+  ensure:
+    conditions:
+      - expression: http.response_time.p95 <= 500
+      - expression: (vusers.created - vusers.completed) / vusers.created * 100 < 1
+
+scenarios:
+  - name: Залишки інвентарю
+    flow:
+      - get:
+          url: /store/inventory
