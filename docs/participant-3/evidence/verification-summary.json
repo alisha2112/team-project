@@ -24,5 +24,11 @@
   "reviewedParticipant2Commit": "a5057b488be0170c5171bc6ac6ea3df2e8ccbcf5",
   "mergedPR5": true,
   "mergeCommit": "2bd0a4dfbffd4c20d70ef7ee5d682df18390da85",
-  "mainCI": "failure: 5 Passed, 1 Failed; both API tests Passed"
+  "mainCI": "failure: 5 Passed, 1 Failed; both API tests Passed",
+  "followupPR": 6,
+  "followupBranch": "fix/participant3-final-review",
+  "followupCodeCommit": "d3b335ff81e0d7ef6c42507960ddeed33f04f730",
+  "followupCodeCI": "success: 6 Passed",
+  "followupCodeRun": "https://github.com/alisha2112/team-project/actions/runs/50608272027",
+  "uiCartSHA256": "64da96da17eb1329e1600a745ef5aec9dd53ee727dc615357e228a0474058f44"
 }
