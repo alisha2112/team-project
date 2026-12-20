@@ -1,0 +1,410 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1218-836-0_26.1218.836.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "E:\\Навчання\\ЯПЗТ\\Груповий_проєкт_Учасник_3\\node_modules\\.pnpm\\@playwright+test@1.66.0\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\integrated-review\\config.cjs"
+    ],
+    "configFile": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\integrated-review\\config.cjs",
+    "rootDir": "E:/Навчання/ЯПЗТ/tmp/pr13/team-project/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Навчання/ЯПЗТ/tmp/pr13/integrated-review/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/Навчання/ЯПЗТ/tmp/pr13/team-project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\integrated-review\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\team-project\\tests",
+        "snapshotDir": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\team-project\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "channel": "chrome",
+          "headless": true,
+          "baseURL": "https://petstore.swagger.io/v2",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\Навчання\\ЯПЗТ\\tmp\\pr13\\integrated-review\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api_pet.spec.js",
+      "file": "api_pet.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "P3-API-01 повний CRUD: POST → GET → PUT → DELETE → GET 404",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2476,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-20T09:33:35.223Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "POST pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc3NTkyMTUyNzc4NDMsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc3NTkyMTUyNzc4NDNcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwiYXZhaWxhYmxlXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET verified pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE1Mjc3ODQzIiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5Nzc1OTIxNTI3Nzg0MyxcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5Nzc1OTIxNTI3Nzg0M1wiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJhdmFpbGFibGVcIn0iCn0="
+                    },
+                    {
+                      "name": "PUT pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc3NTkyMTUyNzc4NDMsXCJuYW1lXCI6XCJxYS1wMy1jcnVkLTE3OTc3NTkyMTUyNzc4NDMtdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJzb2xkXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET verified pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE1Mjc3ODQzIiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5Nzc1OTIxNTI3Nzg0MyxcIm5hbWVcIjpcInFhLXAzLWNydWQtMTc5Nzc1OTIxNTI3Nzg0My11cGRhdGVkXCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInNvbGRcIn0iCn0="
+                    },
+                    {
+                      "name": "DELETE owned pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE1Mjc3ODQzIiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3NzU5MjE1Mjc3ODQzXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET 404 after deletion",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE1Mjc3ODQzIiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "db6f7b56a026324ddcc1-16cfbd9355bb15cbe11a",
+          "file": "api_pet.spec.js",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "P3-API-02 findByStatus: власний pending-об’єкт і GET 404 після очищення",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1576,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-20T09:33:37.741Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "POST pending pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldCIsCiAgInN0YXR1cyI6IDIwMCwKICAiYm9keSI6ICJ7XCJpZFwiOjE3OTc3NTkyMTc3NDcwMzUsXCJuYW1lXCI6XCJxYS1wMy1zdGF0dXMtMTc5Nzc1OTIxNzc0NzAzNVwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cHM6Ly9leGFtcGxlLmNvbS9xYS1wZXQucG5nXCJdLFwidGFnc1wiOltdLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9Igp9"
+                    },
+                    {
+                      "name": "GET verified pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE3NzQ3MDM1IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImlkXCI6MTc5Nzc1OTIxNzc0NzAzNSxcIm5hbWVcIjpcInFhLXAzLXN0YXR1cy0xNzk3NzU5MjE3NzQ3MDM1XCIsXCJwaG90b1VybHNcIjpbXCJodHRwczovL2V4YW1wbGUuY29tL3FhLXBldC5wbmdcIl0sXCJ0YWdzXCI6W10sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0iCn0="
+                    },
+                    {
+                      "name": "GET findByStatus pending",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC9maW5kQnlTdGF0dXM/c3RhdHVzPXBlbmRpbmciLAogICJzdGF0dXMiOiAyMDAsCiAgImJvZHkiOiAiW3tcImlkXCI6MTc5Nzc1MjM1MSxcImNhdGVnb3J5XCI6e1wiaWRcIjoxNzk3NzUyMzUxLFwibmFtZVwiOlwiZG9nXCJ9LFwibmFtZVwiOlwiaGVsbG8ga2l0eSB3aXRoIGZvcm0gdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cDovL2Zvby5iYXIuY29tLzFcIixcImh0dHA6Ly9mb28uYmFyLmNvbS8yXCJdLFwidGFnc1wiOlt7XCJpZFwiOjE3OTc3NTIzNTEsXCJuYW1lXCI6XCJzd2FnZ2VyLWNvZGVnZW4tcHl0aG9uLXBldC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6MTc5Nzc1Mjc0MixcImNhdGVnb3J5XCI6e1wiaWRcIjoxNzk3NzUyNzQyLFwibmFtZVwiOlwiZG9nXCJ9LFwibmFtZVwiOlwiaGVsbG8ga2l0eSB3aXRoIGZvcm0gdXBkYXRlZFwiLFwicGhvdG9VcmxzXCI6W1wiaHR0cDovL2Zvby5iYXIuY29tLzFcIixcImh0dHA6Ly9mb28uYmFyLmNvbS8yXCJdLFwidGFnc1wiOlt7XCJpZFwiOjE3OTc3NTI3NDIsXCJuYW1lXCI6XCJzd2FnZ2VyLWNvZGVnZW4tcHl0aG9uLXBldC10YWdcIn1dLFwic3RhdHVzXCI6XCJwZW5kaW5nXCJ9LHtcImlkXCI6NTAwMCxcImNhdGVnb3J5XCI6e1wiaWRcIjo1LFwibmFtZVwiOlwic3RyaW5nXCJ9LFwibmFtZVwiOlwiZG9nZ2llXCIsXCJwaG90b1VybHNcIjpbXCJzdHJpbmdcIl0sXCJ0YWdzXCI6W3tcImlkXCI6MCxcIm5hbWVcIjpcInN0cmluZ1wifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjoxNzk3NzU2NTM4LFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjE3OTc3NTY1MzgsXCJuYW1lXCI6XCJkb2dcIn0sXCJuYW1lXCI6XCJoZWxsbyBraXR5IHdpdGggZm9ybSB1cGRhdGVkXCIsXCJwaG90b1VybHNcIjpbXCJodHRwOi8vZm9vLmJhci5jb20vMVwiLFwiaHR0cDovL2Zvby5iYXIuY29tLzJcIl0sXCJ0YWdzXCI6W3tcImlkXCI6MTc5Nzc1NjUzOCxcIm5hbWVcIjpcInN3YWdnZXItY29kZWdlbi1weXRob24tcGV0LXRhZ1wifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjozNzE5Mzc0NyxcImNhdGVnb3J5XCI6e1wiaWRcIjo0MTA1Mzg2MCxcIm5hbWVcIjpcImFkaXBpc2ljaW5nIGNpbGx1bSBjdWxwYSBjb25zZXF1YXQgYWxpcXVhXCJ9LFwibmFtZVwiOlwiZG9nZ2llXCIsXCJwaG90b1VybHNcIjpbXCJkZXNlcnVudCBtYWduYSBzaXQgdWxsYW1jbyBjb25zZXF1YXRcIixcImV4IHBhcmlhdHVyIGNvbW1vZG8gcmVwcmVoZW5kZXJpdCBpblwiXSxcInRhZ3NcIjpbe1wiaWRcIjo0Njk1OTQ2OSxcIm5hbWVcIjpcImFsaXF1aXAgaW4gcmVwcmVoZW5kZXJpdCBmdWdpYXRcIn0se1wiaWRcIjotMTU0NDI3NDUsXCJuYW1lXCI6XCJpZCBkXCJ9XSxcInN0YXR1c1wiOlwicGVuZGluZ1wifSx7XCJpZFwiOjE3OTc3NTcyODcsXCJjYXRlZ29yeVwiOntcImlkXCI6MTc5Nzc1NzI4NyxcIm5hbWVcIjpcImRvZ1wifSxcIm5hbWVcIjpcImhlbGxvIGtpdHkgd2l0aCBmb3JtIHVwZGF0ZWRcIixcInBob3RvVXJsc1wiOltcImh0dHA6Ly9mb28uYmFyLmNvbS8xXCIsXCJodHRwOi8vZm9vLmJhci5jb20vMlwiXSxcInRhZ3NcIjpbe1wiaWRcIjoxNzk3NzU3Mjg3LFwibmFtZVwiOlwic3dhZ2dlci1jb2RlZ2VuLXB5dGhvbi1wZXQtdGFnXCJ9XSxcInN0YXR1c1wiOlwicGVuZGluZ1wifSx7XCJpZFwiOjE3OTc3NTc3MjYsXCJjYXRlZ29yeVwiOntcImlkXCI6MTc5Nzc1NzcyNixcIm5hbWVcIjpcImRvZ1wifSxcIm5hbWVcIjpcImhlbGxvIGtpdHkgd2l0aCBmb3JtIHVwZGF0ZWRcIixcInBob3RvVXJsc1wiOltcImh0dHA6Ly9mb28uYmFyLmNvbS8xXCIsXCJodHRwOi8vZm9vLmJhci5jb20vMlwiXSxcInRhZ3NcIjpbe1wiaWRcIjoxNzk3NzU3NzI2LFwibmFtZVwiOlwic3dhZ2dlci1jb2RlZ2VuLXB5dGhvbi1wZXQtdGFnXCJ9XSxcInN0YXR1c1wiOlwicGVuZGluZ1wifSx7XCJpZFwiOjE3OTc3NTg2MTUsXCJjYXRlZ29yeVwiOntcImlkXCI6MTc5Nzc1ODYxNSxcIm5hbWVcIjpcImRvZ1wifSxcIm5hbWVcIjpcImhlbGxvIGtpdHkgd2l0aCBmb3JtIHVwZGF0ZWRcIixcInBob3RvVXJsc1wiOltcImh0dHA6Ly9mb28uYmFyLmNvbS8xXCIsXCJodHRwOi8vZm9vLmJhci5jb20vMlwiXSxcInRhZ3NcIjpbe1wiaWRcIjoxNzk3NzU4NjE1LFwibmFtZVwiOlwic3dhZ2dlci1jb2RlZ2VuLXB5dGhvbi1wZXQtdGFnXCJ9XSxcInN0YXR1c1wiOlwicGVuZGluZ1wifSx7XCJpZFwiOjIyMjIyLFwiY2F0ZWdvcnlcIjp7XCJpZFwiOjExMSxcIm5hbWVcIjpcImphcm1hbnNoYXBlZFwifSxcIm5hbWVcIjpcImdhamppIGt1a2thXCIsXCJwaG90b1VybHNcIjpbbnVsbF0sXCJ0YWdzXCI6W3tcImlkXCI6MSxcIm5hbWVcIjpcIm5hYmF0aVwifV0sXCJzdGF0dXNcIjpcInBlbmRpbmdcIn0se1wiaWRcIjoxNzk3NzU5MjE3NzQ3MDM1LFwibmFtZVwiOlwicWEtcDMtc3RhdHVzLTE3OTc3NTkyMTc3NDcwMzVcIixcInBob3RvVXJsc1wiOltcImh0dHBzOi8vZXhhbXBsZS5jb20vcWEtcGV0LnBuZ1wiXSxcInRhZ3NcIjpbXSxcInN0YXR1c1wiOlwicGVuZGluZ1wifV0iCn0="
+                    },
+                    {
+                      "name": "DELETE owned pet",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE3NzQ3MDM1IiwKICAic3RhdHVzIjogMjAwLAogICJib2R5IjogIntcImNvZGVcIjoyMDAsXCJ0eXBlXCI6XCJ1bmtub3duXCIsXCJtZXNzYWdlXCI6XCIxNzk3NzU5MjE3NzQ3MDM1XCJ9Igp9"
+                    },
+                    {
+                      "name": "GET 404 after deletion",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cHM6Ly9wZXRzdG9yZS5zd2FnZ2VyLmlvL3YyL3BldC8xNzk3NzU5MjE3NzQ3MDM1IiwKICAic3RhdHVzIjogNDA0LAogICJib2R5IjogIntcImNvZGVcIjoxLFwidHlwZVwiOlwiZXJyb3JcIixcIm1lc3NhZ2VcIjpcIlBldCBub3QgZm91bmRcIn0iCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "db6f7b56a026324ddcc1-dee18a0d5d7719e47fe7",
+          "file": "api_pet.spec.js",
+          "line": 94,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ui_cart.spec.js",
+      "file": "ui_cart.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-01 Перегляд картки товару, UC-02 Керування кошиком (AcademyBugs)",
+          "file": "ui_cart.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01 Перехід у картку товару DNK Yellow Shoes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T09:33:39.332Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfda3db9f0b1849a1e2b-76ad6b11a633777f5e1e",
+              "file": "ui_cart.spec.js",
+              "line": 4,
+              "column": 3
+            },
+            {
+              "title": "TC-03 Додавання Blue Tshirt у кошик",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6273,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T09:33:45.528Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfda3db9f0b1849a1e2b-ddfe5752a3c607d95647",
+              "file": "ui_cart.spec.js",
+              "line": 10,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui_catalog.spec.js",
+      "file": "ui_catalog.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-03 Перегляд каталогу, UC-04 Пошук товарів (AcademyBugs)",
+          "file": "ui_catalog.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05 Сортування всіх товарів за назвою від A до Z",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T09:33:51.826Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f442bcd0242377f1f903-9c533c70fd921ef06d6c",
+              "file": "ui_catalog.spec.js",
+              "line": 4,
+              "column": 3
+            },
+            {
+              "title": "TC-07 Пошук Flamingo через Product Search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4865,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-20T09:33:57.334Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f442bcd0242377f1f903-fc9a40cf36e311f6dea7",
+              "file": "ui_catalog.spec.js",
+              "line": 17,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-20T09:33:34.318Z",
+    "duration": 28314.47,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -9,8 +9,17 @@ test.describe('UC-01 Перегляд картки товару, UC-02 Керу�
 
   test('TC-03 Додавання Blue Tshirt у кошик', async ({ page }) => {
     await page.goto('https://academybugs.com/store/blue-tshirt/');
+    const consent = page.getByRole('button', { name: 'Functional only', exact: true });
+    if (await consent.isVisible()) await consent.click();
+    await expect(page.getByRole('heading', { name: 'Blue Tshirt', exact: true })).toBeVisible();
     await page.getByRole('button', { name: 'ADD TO CART' }).click();
     await expect(page).toHaveURL(/my-cart/);
-    await expect(page.getByRole('link', { name: 'Blue Tshirt' }).first()).toBeVisible();
+    // The cart URL changes before its asynchronously loaded product table is ready.
+    const cartRow = page.getByRole('row').filter({
+      has: page.getByRole('link', { name: 'Blue Tshirt', exact: true }),
+    });
+    await expect(cartRow).toBeVisible({ timeout: 15000 });
+    await expect(cartRow).toHaveCount(1);
+    await expect(cartRow.getByRole('spinbutton')).toHaveValue('1');
   });
 });
