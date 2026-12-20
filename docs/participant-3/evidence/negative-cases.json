@@ -1,0 +1,25 @@
+{
+  "missingName": {
+    "id": 20261214045258,
+    "photoUrls": [
+      "https://example.com/p3-missing-name-20261214045258.png"
+    ],
+    "status": "available"
+  },
+  "photo": {
+    "id": 20261214045259,
+    "name": "QA-P3-photo-20261214045259",
+    "photoUrls": [
+      "@@@!!!"
+    ],
+    "status": "available"
+  },
+  "status": {
+    "id": 20261214045260,
+    "name": "QA-P3-status-20261214045260",
+    "photoUrls": [
+      "https://example.com/qa-pet.png"
+    ],
+    "status": "invalid_status"
+  }
+}

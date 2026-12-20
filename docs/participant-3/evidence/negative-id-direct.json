@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "path": "/pet/test",
+  "status": 404,
+  "body": "{\"code\":404,\"type\":\"unknown\",\"message\":\"java.lang.NumberFormatException: For input string: \\\"test\\\"\"}",
+  "note": "Direct HTTP control, separate from Swagger client validation"
+}
